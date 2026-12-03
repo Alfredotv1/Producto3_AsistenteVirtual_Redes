@@ -1,0 +1,4 @@
+0 Buen Estado
+1 Mal Estado
+2 No es un cable UTP
+3 Incompleto
